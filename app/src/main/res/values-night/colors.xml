@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="club_primary">#9DBBFF</color>
+    <color name="club_on_primary">#082B66</color>
+    <color name="club_secondary">#70C9F0</color>
+    <color name="club_on_secondary">#082B3D</color>
+    <color name="club_surface">#171A20</color>
+    <color name="club_background">#101318</color>
+    <color name="club_on_surface">#E3E6ED</color>
+    <color name="club_on_surface_variant">#B8BFCC</color>
+    <color name="club_outline">#737B89</color>
+    <color name="club_error">#FFB4AB</color>
+</resources>

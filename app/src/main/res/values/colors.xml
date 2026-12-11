@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Identidad visual Brandon Club Deportivo -->
+<resources>
+    <color name="club_primary">#12365A</color>
+    <color name="club_on_primary">#FFFFFF</color>
+    <color name="club_secondary">#168FCB</color>
+    <color name="club_on_secondary">#FFFFFF</color>
+    <color name="club_surface">#FFFFFF</color>
+    <color name="club_background">#F7F8FA</color>
+    <color name="club_on_surface">#1A1C1E</color>
+    <color name="club_on_surface_variant">#555B66</color>
+    <color name="club_outline">#8A919C</color>
+    <color name="club_error">#B3261E</color>
+</resources>
